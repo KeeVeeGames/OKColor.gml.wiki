@@ -1,1 +1,11 @@
-Welcome to the OKColor.gml wiki!
+## Setters
+
+## Getters
+
+## Color Getters
+
+## Gamut Mapping
+
+## Mixing
+
+## Cloning
