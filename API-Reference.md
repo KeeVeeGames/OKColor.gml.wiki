@@ -40,7 +40,8 @@ With this method, you can set a color in RGB format. Arguments are optional so y
 | Name | Type | Description |
 |---|---|---|
 | [red] | `Real` | The red component definition of RGB color (in 0-255 range). |
-| [red] | `Real` | The red component definition of RGB color (in 0-255 range). |
+| [green] | `Real` | The green component definition of RGB color (in 0-255 range). |
+| [blue] | `Real` | The blue component definition of RGB color (in 0-255 range). |
 
 **Returns:** `Struct.OKColor` The same OKColor instance that the method was called on, for method chaining.
 
@@ -48,9 +49,31 @@ With this method, you can set a color in RGB format. Arguments are optional so y
 
 ### `setLinearRGB([red], [green], [blue])` ➞ `Struct.OKColor`
 
+With this method, you can set a color in Linear RGB format. Arguments are optional so you can set components separately.
+
+**Parameters:**
+| Name | Type | Description |
+|---|---|---|
+| [red] | `Real` | The red component definition of Linear RGB color (in 0-1 range). |
+| [green] | `Real` | The green component definition of Linear RGB color (in 0-1 range). |
+| [blue] | `Real` | The blue component definition of Linear RGB color (in 0-1 range). |
+
+**Returns:** `Struct.OKColor` The same OKColor instance that the method was called on, for method chaining.
+
 ##
 
 ### `setHSV([hue], [saturation], [value])` ➞ `Struct.OKColor`
+
+With this method, you can set a color in HSV format. Arguments are optional so you can set components separately.
+
+**Parameters:**
+| Name | Type | Description |
+|---|---|---|
+| [hue] | `Real` | The hue component definition of HSV color (in 0-360 range). |
+| [saturation] | `Real` | The saturation component definition of HSV color (in 0-1 range). |
+| [value] | `Real` | The value component definition of HSV color (in 0-1 range). |
+
+**Returns:** `Struct.OKColor` The same OKColor instance that the method was called on, for method chaining.
 
 ##
 
