@@ -96,13 +96,46 @@ With this method, you can set a color in [HSL](https://en.wikipedia.org/wiki/HSL
 
 ### `setLab([lightness], [a], [b])` ➞ `Struct.OKColor`
 
+With this method, you can set a color in [CIELab](https://en.wikipedia.org/wiki/CIELAB_color_space) format. Arguments are optional so you can set components separately.
+
+**Parameters:**
+| Name | Type | Description |
+|---|---|---|
+| [hue] | `Real` | The lightness component definition of CIELab color (in 0-1 range). |
+| [saturation] | `Real` | The a component definition of CIELab color (in -125 to 125 range). |
+| [lightness] | `Real` | The b component definition of CIELab color (in -125 to 125 range). |
+
+**Returns:** `Struct.OKColor` The same OKColor instance that the method was called on, for method chaining.
+
 ##
 
 ### `setLCH([lightness], [chroma], [hue])` ➞ `Struct.OKColor`
 
+With this method, you can set a color in [CIELCH](https://en.wikipedia.org/wiki/HCL_color_space) format. Arguments are optional so you can set components separately.
+
+**Parameters:**
+| Name | Type | Description |
+|---|---|---|
+| [hue] | `Real` | The lightness component definition of CIELCH color (in 0-1 range). |
+| [saturation] | `Real` | The chroma component definition of CIELCH color (in 0-150 range). |
+| [lightness] | `Real` | The hue component definition of CIELCH color (in 0-360 range). |
+
+**Returns:** `Struct.OKColor` The same OKColor instance that the method was called on, for method chaining.
+
 ##
 
 ### `setOKLab([lightness], [a], [b])` ➞ `Struct.OKColor`
+
+With this method, you can set a color in [OKLab](https://bottosson.github.io/posts/oklab/) format. Arguments are optional so you can set components separately.
+
+**Parameters:**
+| Name | Type | Description |
+|---|---|---|
+| [hue] | `Real` | The lightness component definition of CIELab color (in 0-1 range). |
+| [saturation] | `Real` | The a component definition of CIELab color (in -125 to 125 range). |
+| [lightness] | `Real` | The b component definition of CIELab color (in -125 to 125 range). |
+
+**Returns:** `Struct.OKColor` The same OKColor instance that the method was called on, for method chaining.
 
 ##
 
