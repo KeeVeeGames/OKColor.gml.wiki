@@ -131,9 +131,9 @@ With this method, you can set a color in [OKLab](https://bottosson.github.io/pos
 **Parameters:**
 | Name | Type | Description |
 |---|---|---|
-| [hue] | `Real` | The lightness component definition of CIELab color (in 0-1 range). |
-| [saturation] | `Real` | The a component definition of CIELab color (in -125 to 125 range). |
-| [lightness] | `Real` | The b component definition of CIELab color (in -125 to 125 range). |
+| [hue] | `Real` | The lightness component definition of OKLab color (in 0-1 range). |
+| [saturation] | `Real` | The a component definition of OKLab color (in -0.4 to 0.4 range). |
+| [lightness] | `Real` | The b component definition of OKLab color (in -0.4 to 0.4 range). |
 
 **Returns:** `Struct.OKColor` The same OKColor instance that the method was called on, for method chaining.
 
@@ -141,13 +141,46 @@ With this method, you can set a color in [OKLab](https://bottosson.github.io/pos
 
 ### `setOKLCH([lightness], [chroma], [hue])` ➞ `Struct.OKColor`
 
+With this method, you can set a color in [OKLCH](https://evilmartians.com/chronicles/oklch-in-css-why-quit-rgb-hsl) format. Arguments are optional so you can set components separately.
+
+**Parameters:**
+| Name | Type | Description |
+|---|---|---|
+| [hue] | `Real` | The lightness component definition of OKLCH color (in 0-1 range). |
+| [saturation] | `Real` | The chroma component definition of OKLCH color (in 0 to 0.4 range). |
+| [lightness] | `Real` | The hue component definition of OKLCH color (in 0-360 range). |
+
+**Returns:** `Struct.OKColor` The same OKColor instance that the method was called on, for method chaining.
+
 ##
 
 ### `setLMS([long], [medium], [short])` ➞ `Struct.OKColor`
 
+With this method, you can set a color in [LMS](https://en.wikipedia.org/wiki/LMS_color_space) format that is mostly used for technical needs. Arguments are optional so you can set components separately.
+
+**Parameters:**
+| Name | Type | Description |
+|---|---|---|
+| [hue] | `Real` | The long wavelength definition of LMS color. |
+| [saturation] | `Real` | The medium wavelength definition of LMS color. |
+| [lightness] | `Real` | The short wavelength definition of LMS color. |
+
+**Returns:** `Struct.OKColor` The same OKColor instance that the method was called on, for method chaining.
+
 ##
 
 ### `setXYZ(x, y, z)` ➞ `Struct.OKColor`
+
+With this method, you can set a color in [CIE XYZ](https://en.wikipedia.org/wiki/CIE_1931_color_space) format that is mostly used for technical needs. Arguments are optional so you can set components separately.
+
+**Parameters:**
+| Name | Type | Description |
+|---|---|---|
+| [hue] | `Real` | The X component definition of CIE XYZ color. |
+| [saturation] | `Real` | The Y component definition of CIE XYZ color. |
+| [lightness] | `Real` | The Z component definition of CIE XYZ color. |
+
+**Returns:** `Struct.OKColor` The same OKColor instance that the method was called on, for method chaining.
 
 ## Getters
 
