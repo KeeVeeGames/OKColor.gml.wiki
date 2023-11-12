@@ -272,7 +272,25 @@ With this method, you can get a color in raw CIE XYZ format that is mostly used 
 
 ## Gamut Mapping
 
+When dealing with different color models you can retrieve a color that lies outside of the renderable range called ["gamut"](https://en.wikipedia.org/wiki/Gamut). Gamut mapping is the process of taking a color that is out of gamut and adjusting it such that it fits within it. Currently, OKColor only supports 24-bit sRGB color gamut that GameMaker can render on screen.
 
+`OKColorMapping` enum sets the type of gamut mapping method in [Color Getters](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#color-getters), [Mixing](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#mixing) and other functions.
+
+### `OKColorMapping.None`
+
+Won't do any gamut mapping and pass the color values unchanged. May produce colors outside of gamut and renders incorrectly.
+
+### `OKColorMapping.Clip`
+
+The naive version of gamut mapping clamping RGB values to 0-255 range. The fastest to compute (aside from no mapping at all) but gives mostly poor results.
+
+
+
+### `OKColorMapping.Geometric`
+
+### `OKColorMapping.Chroma`
+
+### `OKColorMapping.OKChroma`
 
 ## Color Getters
 
