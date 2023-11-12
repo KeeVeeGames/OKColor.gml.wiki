@@ -1,4 +1,6 @@
-## `new OKColor()` ➞ `Struct.OKColor`
+## Constructor
+
+### `new OKColor()` ➞ `Struct.OKColor`
 
 This constructor will return a new instance of the OKColor struct to hold a color data.
 
