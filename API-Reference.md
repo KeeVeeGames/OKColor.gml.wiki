@@ -10,7 +10,7 @@ Check out [How to use](https://github.com/KeeVeeGames/OKColor.gml/tree/main#how-
 
 ### `setColor(color)` ➞ `Struct.OKColor`
 
-With this method, you can set a color for OKColor struct in GameMaker format.
+With this method, you can set a color for OKColor struct in [GameMaker](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Drawing/Colour_And_Alpha/Colour_And_Alpha.htm) format.
 
 **Parameters:**
 | Name | Type | Description |
@@ -36,7 +36,7 @@ With this method, you can set a color for OKColor struct in a string format.
 
 ### `setRGB([red], [green], [blue])` ➞ `Struct.OKColor`
 
-With this method, you can set a color in RGB format. Arguments are optional so you can set components separately.
+With this method, you can set a color in [sRGB](https://en.wikipedia.org/wiki/SRGB) format. Arguments are optional so you can set components separately.
 
 **Parameters:**
 | Name | Type | Description |
@@ -51,7 +51,7 @@ With this method, you can set a color in RGB format. Arguments are optional so y
 
 ### `setLinearRGB([red], [green], [blue])` ➞ `Struct.OKColor`
 
-With this method, you can set a color in Linear RGB format. Arguments are optional so you can set components separately.
+With this method, you can set a color in non-gamma corrected [Linear RGB](https://en.wikipedia.org/wiki/SRGB#From_CIE_XYZ_to_sRGB) format. Arguments are optional so you can set components separately.
 
 **Parameters:**
 | Name | Type | Description |
@@ -66,7 +66,7 @@ With this method, you can set a color in Linear RGB format. Arguments are option
 
 ### `setHSV([hue], [saturation], [value])` ➞ `Struct.OKColor`
 
-With this method, you can set a color in HSV format. Arguments are optional so you can set components separately.
+With this method, you can set a color in [HSV](https://en.wikipedia.org/wiki/HSL_and_HSV) format. Arguments are optional so you can set components separately.
 
 **Parameters:**
 | Name | Type | Description |
@@ -80,6 +80,17 @@ With this method, you can set a color in HSV format. Arguments are optional so y
 ##
 
 ### `setHSL([hue], [saturation], [lightness])` ➞ `Struct.OKColor`
+
+With this method, you can set a color in [HSL](https://en.wikipedia.org/wiki/HSL_and_HSV) format. Arguments are optional so you can set components separately.
+
+**Parameters:**
+| Name | Type | Description |
+|---|---|---|
+| [hue] | `Real` | The hue component definition of HSL color (in 0-360 range). |
+| [saturation] | `Real` | The saturation component definition of HSL color (in 0-1 range). |
+| [lightness] | `Real` | The lightness component definition of HSL color (in 0-1 range). |
+
+**Returns:** `Struct.OKColor` The same OKColor instance that the method was called on, for method chaining.
 
 ##
 
