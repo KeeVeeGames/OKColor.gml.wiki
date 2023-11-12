@@ -1,4 +1,84 @@
+## `new OKColor()` ➞ `Struct.OKColor`
+
+This constructor will return a new instance of the OKColor struct to hold a color data.
+
+Check out [How to use](https://github.com/KeeVeeGames/OKColor.gml/tree/main#how-to-use) section for basics.
+
 ## Setters
+
+### `setColor(color)` ➞ `Struct.OKColor`
+
+With this method, you can set a color for OKColor struct in GameMaker format.
+
+**Parameters:**
+| Name | Type | Description |
+|---|---|---|
+| color | `Constant.Color` | The color definition in GameMaker supported format, can be c_color constant, #rrggbb, $bbggrr or a decimal number. |
+
+**Returns:** `Struct.OKColor` The same OKColor instance that the method was called on, for method chaining.
+
+##
+
+### `setHex(hex)` ➞ `Struct.OKColor`
+
+With this method, you can set a color for OKColor struct in a string format.
+
+**Parameters:**
+| Name | Type | Description |
+|---|---|---|
+| hex | `String` | The color definition in hex format as a string "#rrggbb". |
+
+**Returns:** `Struct.OKColor` The same OKColor instance that the method was called on, for method chaining.
+
+##
+
+### `setRGB([red], [green], [blue])` ➞ `Struct.OKColor`
+
+With this method, you can set a color in RGB format. Arguments are optional so you can set components separately.
+
+**Parameters:**
+| Name | Type | Description |
+|---|---|---|
+| [red] | `Real` | The red component definition of RGB color (in 0-255 range). |
+| [red] | `Real` | The red component definition of RGB color (in 0-255 range). |
+
+**Returns:** `Struct.OKColor` The same OKColor instance that the method was called on, for method chaining.
+
+##
+
+### `setLinearRGB([red], [green], [blue])` ➞ `Struct.OKColor`
+
+##
+
+### `setHSV([hue], [saturation], [value])` ➞ `Struct.OKColor`
+
+##
+
+### `setHSL([hue], [saturation], [lightness])` ➞ `Struct.OKColor`
+
+##
+
+### `setLab([lightness], [a], [b])` ➞ `Struct.OKColor`
+
+##
+
+### `setLCH([lightness], [chroma], [hue])` ➞ `Struct.OKColor`
+
+##
+
+### `setOKLab([lightness], [a], [b])` ➞ `Struct.OKColor`
+
+##
+
+### `setOKLCH([lightness], [chroma], [hue])` ➞ `Struct.OKColor`
+
+##
+
+### `setLMS([long], [medium], [short])` ➞ `Struct.OKColor`
+
+##
+
+### `setXYZ(x, y, z)` ➞ `Struct.OKColor`
 
 ## Getters
 
