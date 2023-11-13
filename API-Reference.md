@@ -101,7 +101,7 @@ With this method, you can set a color in [CIELab](https://en.wikipedia.org/wiki/
 **Parameters:**
 | Name | Type | Description |
 |---|---|---|
-| [lightness] | `Real` | The lightness component definition of CIELab color (in 0-1 range). |
+| [lightness] | `Real` | The lightness component definition of CIELab color (in 0-100 range). |
 | [a] | `Real` | The a component definition of CIELab color (in -125 to 125 range). |
 | [b] | `Real` | The b component definition of CIELab color (in -125 to 125 range). |
 
@@ -116,7 +116,7 @@ With this method, you can set a color in [CIELCH](https://en.wikipedia.org/wiki/
 **Parameters:**
 | Name | Type | Description |
 |---|---|---|
-| [lightness] | `Real` | The lightness component definition of CIELCH color (in 0-1 range). |
+| [lightness] | `Real` | The lightness component definition of CIELCH color (in 0-100 range). |
 | [chroma] | `Real` | The chroma component definition of CIELCH color (in 0-150 range). |
 | [hue] | `Real` | The hue component definition of CIELCH color (in 0-360 range). |
 
