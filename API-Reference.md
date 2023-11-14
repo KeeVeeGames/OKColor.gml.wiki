@@ -427,3 +427,38 @@ With this method you can mix additional color to the current one with a specifie
 **Returns:** `Struct.OKColor` The same OKColor instance that the method was called on, for method chaining.
 
 ## Cloning
+
+### `clone()` ➞ `Struct.OKColor`
+
+With this method you can get a new copy of OKColor struct with the same color.
+
+**Returns:** `Struct.OKColor` New OKColor instance.
+
+##
+
+### `cloneMapped([gamutMapping])` ➞ `Struct.OKColor`
+
+With this method you can get a new copy of OKColor struct with the same color [mapped for rendering](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#gamut-mapping).
+
+**Parameters:**
+| Name | Type | Description |
+|---|---|---|
+| [gamutMapping] | [`Enum.OKColorMapping`](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#gamut-mapping) | Gamut mapping type, default is [OKColorMapping.OKChroma](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#okcolormappingokchroma). |
+
+**Returns:** `Struct.OKColor` The same OKColor instance that the method was called on, for method chaining.
+
+##
+
+### `cloneMixed(mixColor, amount, [colorMixing], [gamutMapping])` ➞ `Struct.OKColor`
+
+With this method you can get a new copy of OKColor struct with the additional [color mixed](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#mixing).
+
+**Parameters:**
+| Name | Type | Description |
+|---|---|---|
+| mixColor | `Struct.OKColor` | Additional color to mix with. |
+| amount | `Real` | How much to mix a color in 0-1 range. |
+| [colorMixing] | `Enum.OKColorMixing` | Color mixing type, default is [OKColorMixing.OKLab](). |
+| [gamutMapping] | [`Enum.OKColorMapping`](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#gamut-mapping) | Gamut mapping type, default is [OKColorMapping.OKChroma](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#okcolormappingokchroma). |
+
+**Returns:** `Struct.OKColor` New OKColor instance.
