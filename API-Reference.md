@@ -278,19 +278,39 @@ When dealing with different color models you can retrieve a color that lies outs
 
 ### `OKColorMapping.None`
 
-Won't do any gamut mapping and pass the color values unchanged. May produce colors outside of gamut and renders incorrectly.
+Won't do any gamut mapping and pass the color values unchanged. It may produce colors outside of gamut and that will render incorrectly.
 
 ### `OKColorMapping.Clip`
 
 The naive version of gamut mapping clamping RGB values to 0-255 range. The fastest to compute (aside from no mapping at all) but gives mostly poor results.
 
+![gamut_clip](https://github.com/KeeVeeGames/OKColor.gml/assets/10993317/11bc3480-6215-40b7-8e45-7c0060cae206)
 
+Here in the example is a number of colors generated outside of gamut, in the form of gradients from lowest to maximum lightness. Clip method doesn't reflect the lightness, distributes colors non-linearly and performs hue shifts. Clipping is still very important and can be used to trim minor channel noise after certain color operations.
 
 ### `OKColorMapping.Geometric`
 
+The method is based on the geometric representation of gamut triangle finding the intersection of the outside color with the gamut and moving it inside. Works faster than chroma reduction algorithms shown below, but produces slightly worse results.
+
+![gamut_geometric](https://github.com/KeeVeeGames/OKColor.gml/assets/10993317/0145060f-44e9-4db9-9512-5fad22c4fa1d)
+
+Here in the example is a number of colors generated outside of gamut, in the form of gradients from lowest to maximum lightness. Geometric method copes better with preserving lightness and color distribution, but with hue shifts to purple on reds and blues and some artefacts on darker colors.
+
 ### `OKColorMapping.Chroma`
 
+It's a chroma reduction algorithm in CIELCH color space with deltaEOK distance function. Along with the OKChroma method it is the slowest to compute but provides more consistent results.
+
+![gamut_lch](https://github.com/KeeVeeGames/OKColor.gml/assets/10993317/173fcac7-def8-499f-9cf1-b1cb951a5767)
+
+Here in the example is a number of colors generated outside of gamut, in the form of gradients from lowest to maximum lightness. Chroma handles lighting better with little to no artefacts on the dark but with a hue shift to yellow on reds and less to purple on blues. Worse than OKChroma in terms of lightness linearity but someone may want to use this instead as CIELCH is a more well-understood color space.
+
 ### `OKColorMapping.OKChroma`
+
+It's a chroma reduction algorithm in OKLCH color space with deltaEOK distance function. Along with the Chroma method it is the slowest to compute but provides the most consistent results. Currently the default gamut mapping method.
+
+![gamut_oklch](https://github.com/KeeVeeGames/OKColor.gml/assets/10993317/a428c9a0-e1bb-45a2-96a2-652a3dece7a8)
+
+Here in the example is a number of colors generated outside of gamut, in the form of gradients from lowest to maximum lightness. OKChroma 
 
 ## Color Getters
 
