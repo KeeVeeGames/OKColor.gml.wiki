@@ -321,7 +321,7 @@ With this method you can get a color value valid for rendering in [GameMaker](ht
 **Parameters:**
 | Name | Type | Description |
 |---|---|---|
-| [gamutMapping] | `Enum.OKColorMapping` | Gamut mapping type, default is OKLCH chroma reduction. |
+| [gamutMapping] | [`Enum.OKColorMapping`](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#gamut-mapping) | Gamut mapping type, default is OKLCH chroma reduction. |
 
 **Returns:** `Constant.Color`
 
@@ -334,7 +334,7 @@ With this method you can get a color value valid for rendering in hex format as 
 **Parameters:**
 | Name | Type | Description |
 |---|---|---|
-| [gamutMapping] | `Enum.OKColorMapping` | Gamut mapping type, default is OKLCH chroma reduction. |
+| [gamutMapping] | [`Enum.OKColorMapping`](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#gamut-mapping) | Gamut mapping type, default is OKLCH chroma reduction. |
 
 **Returns:** `String`
 
@@ -347,7 +347,7 @@ With this method you can get color values valid for rendering in RGB format.
 **Parameters:**
 | Name | Type | Description |
 |---|---|---|
-| [gamutMapping] | `Enum.OKColorMapping` | Gamut mapping type, default is OKLCH chroma reduction. |
+| [gamutMapping] | [`Enum.OKColorMapping`](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#gamut-mapping) | Gamut mapping type, default is OKLCH chroma reduction. |
 
 **Returns:** `Struct { r : Real, g : Real, b : Real }`
 
@@ -360,7 +360,7 @@ With this method you can get color values valid for rendering in HSV format.
 **Parameters:**
 | Name | Type | Description |
 |---|---|---|
-| [gamutMapping] | `Enum.OKColorMapping` | Gamut mapping type, default is OKLCH chroma reduction. |
+| [gamutMapping] | [`Enum.OKColorMapping`](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#gamut-mapping) | Gamut mapping type, default is OKLCH chroma reduction. |
 
 **Returns:** `Struct { h : Real, s : Real, v : Real }`
 
@@ -373,7 +373,7 @@ With this method you can get color values valid for rendering in GameMaker HSV f
 **Parameters:**
 | Name | Type | Description |
 |---|---|---|
-| [gamutMapping] | `Enum.OKColorMapping` | Gamut mapping type, default is OKLCH chroma reduction. |
+| [gamutMapping] | [`Enum.OKColorMapping`](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#gamut-mapping) | Gamut mapping type, default is OKLCH chroma reduction. |
 
 **Returns:** `Struct { h : Real, s : Real, v : Real }`
 
@@ -386,7 +386,7 @@ With this method you can get color values valid for rendering in HSL format.
 **Parameters:**
 | Name | Type | Description |
 |---|---|---|
-| [gamutMapping] | `Enum.OKColorMapping` | Gamut mapping type, default is OKLCH chroma reduction. |
+| [gamutMapping] | [`Enum.OKColorMapping`](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#gamut-mapping) | Gamut mapping type, default is OKLCH chroma reduction. |
 
 **Returns:** `Struct { h : Real, s : Real, l : Real }`
 
