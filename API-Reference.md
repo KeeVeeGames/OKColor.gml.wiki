@@ -397,6 +397,7 @@ With this method you can get color values valid for rendering in HSL format.
 Mixing is a process of merging two colors to produce a new color. OKColor have several mixing algorithms that interpolate colors with different color models. You can learn more about the specifics of different mixing methods [here](https://github.com/KeeVeeGames/OKColor.gml#mixing-the-colors). Here is a quick example:
 
 ![figure_1_9_blue_yellow_gradient](https://github.com/KeeVeeGames/OKColor.gml/assets/10993317/2ef39928-5426-4b96-bec6-036907979f17)
+![figure_1_7_aqua_gred_gradient](https://github.com/KeeVeeGames/OKColor.gml/assets/10993317/2545953b-9cb0-4955-bea2-887a4874e948)
 
 `OKColorMixing` enum sets the mixing colors method.
 
