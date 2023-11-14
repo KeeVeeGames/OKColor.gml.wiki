@@ -394,6 +394,36 @@ With this method you can get color values valid for rendering in HSL format.
 
 ## Mixing
 
+Mixing is a process of merging two colors to produce a new color. OKColor have several mixing algorithms that interpolate colors with different color models. You can learn more about the specifics of different mixing methods [here](https://github.com/KeeVeeGames/OKColor.gml#mixing-the-colors). Here is a quick example:
 
+![figure_1_9_blue_yellow_gradient](https://github.com/KeeVeeGames/OKColor.gml/assets/10993317/2ef39928-5426-4b96-bec6-036907979f17)
+
+`OKColorMixing` enum sets the mixing colors method.
+
+### OKColorMixing.RGB
+
+Performs the mixing in RGB color space. Basically the same as the GameMaker's system `merge_color`.
+
+### OKColorMixing.Lab
+
+Performs the mixing in Lab color space.
+
+### OKColorMixing.OKLab
+
+Performs the mixing in OKLab color space. Currently is the default method of color mixing.
+
+### `mix(mixColor, amount, [colorMixing], [gamutMapping])` ➞ `Struct.OKColor`
+
+With this method you can mix additional color to the current one with a specified amount.
+
+**Parameters:**
+| Name | Type | Description |
+|---|---|---|
+| mixColor | `Struct.OKColor` | Additional color to mix with. |
+| amount | `Real` | How much to mix a color in 0-1 range. |
+| [colorMixing] | `Enum.OKColorMixing` | Color mixing type, default is [OKColorMixing.OKLab](). |
+| [gamutMapping] | [`Enum.OKColorMapping`](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#gamut-mapping) | Gamut mapping type, default is [OKColorMapping.OKChroma](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#okcolormappingokchroma). |
+
+**Returns:** `Struct.OKColor` The same OKColor instance that the method was called on, for method chaining.
 
 ## Cloning
