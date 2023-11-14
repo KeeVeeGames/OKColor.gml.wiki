@@ -310,7 +310,7 @@ It's a chroma reduction algorithm in OKLCH color space with deltaEOK distance fu
 
 ![gamut_oklch](https://github.com/KeeVeeGames/OKColor.gml/assets/10993317/a428c9a0-e1bb-45a2-96a2-652a3dece7a8)
 
-Here in the example is a number of colors generated outside of gamut, in the form of gradients from lowest to maximum lightness. OKChroma 
+Here in the example is a number of colors generated outside of gamut, in the form of gradients from lowest to maximum lightness. OKChroma provides the best results on color distributions, no hue shifts and constant linear lightness. OKLCH is a relatively new color model and may have certain quirks, but generally it is a preferable option. Recommended as a default method in [CSS](https://drafts.csswg.org/css-color/#binsearch).
 
 ## Color Getters
 
