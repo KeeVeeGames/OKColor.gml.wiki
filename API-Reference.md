@@ -189,7 +189,7 @@ With this method, you can set a color in [CIE XYZ](https://en.wikipedia.org/wiki
 
 ### `getRGB()` ➞ `Struct { r : Real, g : Real, b : Real }`
 
-With this method, you can get a color in raw RGB format.
+With this method, you can get a color in raw RGB format. Rendering-safe version: [`colorRGB()`](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#colorrgbgamutmapping--struct--r--real-g--real-b--real-).
 
 **Returns:** `Struct { r : Real, g : Real, b : Real }`
 
@@ -205,7 +205,7 @@ With this method, you can get a color in raw non-gamma corrected Linear RGB form
 
 ### `getHSV()` ➞ `Struct { h : Real, s : Real, v : Real }`
 
-With this method, you can get a color in raw HSV format.
+With this method, you can get a color in raw HSV format. Rendering-safe versions: [`colorHSV()`](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#colorhsvgamutmapping--struct--h--real-s--real-v--real-) and [`colorGMHSV()`](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#colorgmhsvgamutmapping--struct--h--real-s--real-v--real-).
 
 > [!WARNING]
 > Hue in the resulting struct can be `NaN`, if the saturation is 0, for example. `NaN` hue can be safely treated as 0 in outside use.
@@ -216,7 +216,7 @@ With this method, you can get a color in raw HSV format.
 
 ### `getHSL()` ➞ `Struct { h : Real, s : Real, l : Real }`
 
-With this method, you can get a color in raw HSL format.
+With this method, you can get a color in raw HSL format. Rendering-safe versions: [`colorHSL()](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#colorhslgamutmapping--struct--h--real-s--real-l--real-).
 
 > [!WARNING]
 > Hue in the resulting struct can be `NaN`, if the saturation is 0, for example. `NaN` hue can be safely treated as 0 in outside use.
