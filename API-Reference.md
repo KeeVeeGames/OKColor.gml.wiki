@@ -393,8 +393,6 @@ With this method you can get color values valid for rendering in HSL format.
 
 **Returns:** `Struct { h : Real, s : Real, l : Real }`
 
-##
-
 ## Mixing
 
 Mixing is a process of merging two colors to produce a new color. OKColor have several mixing algorithms that interpolate colors with different color models. You can learn more about the specifics of different mixing methods [here](https://github.com/KeeVeeGames/OKColor.gml#mixing-the-colors). Here is a quick example:
