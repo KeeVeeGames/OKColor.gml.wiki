@@ -427,7 +427,7 @@ With this method you can mix additional color to the current one with a specifie
 |---|---|---|
 | mixColor | `Struct.OKColor` | Additional color to mix with. |
 | amount | `Real` | How much to mix a color in 0-1 range. |
-| [colorMixing] | `Enum.OKColorMixing` | Color mixing type, default is [OKColorMixing.OKLab](). |
+| [colorMixing] | [`Enum.OKColorMixing`](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#mixing) | Color mixing type, default is [OKColorMixing.OKLab](). |
 | [gamutMapping] | [`Enum.OKColorMapping`](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#gamut-mapping) | Gamut mapping type, default is [OKColorMapping.OKChroma](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#okcolormappingokchroma). |
 
 **Returns:** `Struct.OKColor` The same OKColor instance that the method was called on, for method chaining.
@@ -464,7 +464,7 @@ With this method you can get a new copy of OKColor struct with the additional [c
 |---|---|---|
 | mixColor | `Struct.OKColor` | Additional color to mix with. |
 | amount | `Real` | How much to mix a color in 0-1 range. |
-| [colorMixing] | `Enum.OKColorMixing` | Color mixing type, default is [OKColorMixing.OKLab](). |
+| [colorMixing] | [`Enum.OKColorMixing`](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#mixing) | Color mixing type, default is [OKColorMixing.OKLab](). |
 | [gamutMapping] | [`Enum.OKColorMapping`](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#gamut-mapping) | Gamut mapping type, default is [OKColorMapping.OKChroma](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#okcolormappingokchroma). |
 
 **Returns:** `Struct.OKColor` New OKColor instance.
