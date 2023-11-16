@@ -281,7 +281,7 @@ When dealing with different color models you can retrieve a color that lies outs
 
 ### `OKColorMapping.None`
 
-Won't do any gamut mapping and pass the color values unchanged. It may produce colors outside of gamut and that will render incorrectly.
+Won't do any gamut mapping and pass the color values unchanged. It may produce colors outside of gamut that will render incorrectly.
 
 ### `OKColorMapping.Clip`
 
@@ -293,7 +293,7 @@ Here in the example is a number of colors generated outside of gamut, in the for
 
 ### `OKColorMapping.Geometric`
 
-The method is based on the geometric representation of gamut triangle finding the intersection of the outside color with the gamut and moving it inside. Works faster than chroma reduction algorithms shown below, but produces slightly worse results.
+The method is based on the geometric representation of gamut triangle finding the intersection of the outside color with the gamut and moving it inside. Self-invented by me for this library. Works faster than chroma reduction algorithms shown below and produces results similar to Chroma method but worse than OKChroma.
 
 ![gamut_geometric](https://github.com/KeeVeeGames/OKColor.gml/assets/10993317/0145060f-44e9-4db9-9512-5fad22c4fa1d)
 
@@ -451,7 +451,7 @@ With this method you can get a new copy of OKColor struct with the same color [m
 |---|---|---|
 | [gamutMapping] | [`Enum.OKColorMapping`](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#gamut-mapping) | Gamut mapping type, default is [OKColorMapping.OKChroma](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#okcolormappingokchroma). |
 
-**Returns:** `Struct.OKColor` The same OKColor instance that the method was called on, for method chaining.
+**Returns:** `Struct.OKColor` New OKColor instance.
 
 ##
 
