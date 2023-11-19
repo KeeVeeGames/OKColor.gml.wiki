@@ -420,7 +420,7 @@ Performs the mixing in OKLab color space. Currently is the default method of col
 
 ### `mix(mixColor, amount, [colorMixing], [gamutMapping])` ➞ `Struct.OKColor`
 
-With this method you can mix additional color to the current one with a specified amount.
+With this method you can mix additional color to the current one with a specified amount. [Pure version](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#clonemixedmixcolor-amount-colormixing-gamutmapping--structokcolor) is also available that returns new color instead of mutating current one.
 
 **Parameters:**
 | Name | Type | Description |
