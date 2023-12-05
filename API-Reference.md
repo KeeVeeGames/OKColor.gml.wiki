@@ -2,7 +2,7 @@
 
 ### `new OKColor()` ➞ `Struct.OKColor`
 
-This constructor will return a new instance of the OKColor struct to hold a color data.
+This constructor returns a new instance of the OKColor struct to hold a color data.
 
 Check out [How to use](https://github.com/KeeVeeGames/OKColor.gml/tree/main#how-to-use) section for basics.
 
@@ -216,7 +216,7 @@ With this method, you can get a color in raw HSV format. Rendering-safe versions
 
 ### `getHSL()` ➞ `Struct { h : Real, s : Real, l : Real }`
 
-With this method, you can get a color in raw HSL format. Rendering-safe versions: [`colorHSL()](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#colorhslgamutmapping--struct--h--real-s--real-l--real-).
+With this method, you can get a color in raw HSL format. Rendering-safe version: [`colorHSL()`](https://github.com/KeeVeeGames/OKColor.gml/wiki/API-Reference#colorhslgamutmapping--struct--h--real-s--real-l--real-).
 
 > [!WARNING]
 > Hue in the resulting struct can be `NaN`, if the saturation is 0, for example. `NaN` hue can be safely treated as 0 in outside use.
