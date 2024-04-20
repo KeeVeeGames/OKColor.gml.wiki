@@ -289,7 +289,7 @@ The naive version of gamut mapping clamping RGB values to 0-255 range. The faste
 
 ![gamut_clip](https://github.com/KeeVeeGames/OKColor.gml/assets/10993317/11bc3480-6215-40b7-8e45-7c0060cae206)
 
-Here in the example is a number of colors generated outside of gamut, in the form of gradients from lowest to maximum lightness. Clip method doesn't reflect the lightness, distributes colors non-linearly and performs hue shifts. Clipping is still very important and can be used to trim minor channel noise after certain color operations.
+Here in the example is a number of colors generated outside of gamut, in the form of gradients from lowest to maximum lightness. Clip method doesn't reflect the lightness, distributes colors non-linearly and performs hue shifts so generally it's not recommended to use. Clipping is still very important and can be used to trim minor channel noise after certain color operations.
 
 ### `OKColorMapping.Geometric`
 
@@ -313,7 +313,7 @@ It's a chroma reduction algorithm in OKLCH color space with deltaEOK distance fu
 
 ![gamut_oklch](https://github.com/KeeVeeGames/OKColor.gml/assets/10993317/a428c9a0-e1bb-45a2-96a2-652a3dece7a8)
 
-Here in the example is a number of colors generated outside of gamut, in the form of gradients from lowest to maximum lightness. OKChroma provides the best results on color distributions, no hue shifts and constant linear lightness. OKLCH is a relatively new color model and may have certain quirks, but generally it is a preferable option. Recommended as a default method in [CSS](https://drafts.csswg.org/css-color/#binsearch).
+Here in the example is a number of colors generated outside of gamut, in the form of gradients from lowest to maximum lightness. OKChroma provides the best results on color distributions, no hue shifts and constant linear lightness. OKLCH is a relatively new color model and may have certain quirks, but generally it is a preferable option. Also recommended as a default method in [CSS](https://drafts.csswg.org/css-color/#binsearch).
 
 ## Color Getters
 
